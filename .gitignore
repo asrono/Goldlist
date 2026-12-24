@@ -1,0 +1,27 @@
+# Build & Gradle caches
+.gradle/
+.kotlin/
+.idea/
+.toolchain/
+build/
+app/build/
+shared/build/
+desktop/build/
+
+# Local config & signing secrets
+local.properties
+keystore.properties
+*.jks
+*.keystore
+*.iml
+
+# Local build outputs & sample/state files
+*.apk
+*.aab
+*.zip
+sample_*.json
+goldlist_state.json*
+
+# OS clutter
+.DS_Store
+Thumbs.db
