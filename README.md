@@ -1,6 +1,7 @@
 # Goldlist — Minimalist E-Ink App
 
 A free, open-source, distraction-free app for the **Goldlist Method** of language learning, built in Kotlin & Compose Multiplatform for **Android** (designed for e-ink phones/tablets like the Bigme HiBreak Pro & Boox, works great on regular phones too) and **Windows Desktop**.
+<img width="1500" height="2000" alt="GL_photo" src="https://github.com/user-attachments/assets/58a3eb0a-7d62-49d9-8476-6e44ec68188a" />
 
 ---
 
