@@ -141,6 +141,7 @@ jobs:
           cat artifacts/android-release/SHA256SUMS-android.txt artifacts/windows-release/SHA256SUMS-windows.txt > final/SHA256SUMS.txt
 
           gh release create "$TAG_NAME" final/* \
+            --repo "${{ github.repository }}" \
             --title "Goldlist $TAG_NAME" \
             --generate-notes \
-            --verify-tag || gh release upload "$TAG_NAME" final/* --clobber
+            --verify-tag || gh release upload "$TAG_NAME" final/* --repo "${{ github.repository }}" --clobber
