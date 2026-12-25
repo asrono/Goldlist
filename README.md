@@ -35,14 +35,14 @@ A free, open-source, distraction-free app for the **Goldlist Method** of languag
 - **100% Free & Open Source** (MIT License) — no ads, no tracking, no analytics, no proprietary backend.
 - **Minimal Android Permission**: Only `android.permission.INTERNET` is requested, and network calls are made **only** when you explicitly configure Gemini AI or GitHub Gist Sync. The app works completely offline without either.
 - **Local-Only Secrets**: Your Gemini API key and GitHub token are stored strictly on-device and are explicitly stripped before any cloud sync.
-- **Verifiable Releases**: Official APKs and Windows builds on the [Releases](../../releases) page are built directly from this public source code by **GitHub Actions**, accompanied by `SHA256SUMS.txt` and GitHub Build Provenance Attestations.
+- **Verifiable Releases**: Official APKs and Windows builds on the [Releases](https://github.com/asrono/Goldlist/releases) page are built directly from this public source code by **GitHub Actions**, accompanied by `SHA256SUMS.txt` and GitHub Build Provenance Attestations.
 - **Note on Windows SmartScreen**: The Windows ZIP is unsigned (code-signing certificates cost hundreds of dollars/year), so Windows Defender SmartScreen will show an *"Unknown publisher"* prompt on first launch. You can verify the checksum, inspect the source code, or build it yourself in one command below.
 
 ---
 
 ## Download & Install
 
-Grab the latest build from the **[GitHub Releases](../../releases)** page:
+Grab the latest build from the **[GitHub Releases](https://github.com/asrono/Goldlist/releases)** page:
 
 - **Android (8.0+ / API 26+)**: Download `Goldlist-Android-v*.apk` and open it on your device (or track updates automatically with [Obtainium](https://github.com/ImranR98/Obtainium)).
 - **Windows (x64)**: Download `Goldlist-Windows-x64-v*.zip`, unzip it, and run `Goldlist.exe` (Java is bundled — nothing else to install).
